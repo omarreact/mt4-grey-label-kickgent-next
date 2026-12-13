@@ -7,10 +7,10 @@ const routes = [
   "/", "/mt4-grey-label", "/mt5-grey-label", "/turnkey-grey-label",
   "/forex-broker-crm", "/forex-broker-website", "/forex-liquidity-bridge",
   "/pamm-mam", "/how-to-start-forex-brokerage", "/scale-forex-brokerage",
-  "/about", "/contact",
+  "/about", "/contact", "/sitemap",
 ];
 
-test("standalone website.html provides all twelve pages", async ({ page }) => {
+test("standalone website.html provides all thirteen pages", async ({ page }) => {
   await page.goto(html, { waitUntil: "domcontentloaded" });
   for (const route of routes) {
     await page.evaluate((path) => { location.hash = path; }, route);
