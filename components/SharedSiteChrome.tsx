@@ -327,6 +327,9 @@ export function SharedSiteFooter() {
               <Link className="w-fit text-sm font-medium text-violet-100/70 no-underline transition hover:text-white" href="/contact">
                 Contact Us
               </Link>
+              <Link className="w-fit text-sm font-medium text-violet-100/70 no-underline transition hover:text-white" href="/sitemap">
+                Sitemap
+              </Link>
             </div>
           </div>
           <div data-footer-contact className="min-w-0 max-[720px]:col-span-2">
