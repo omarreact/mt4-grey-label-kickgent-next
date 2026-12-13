@@ -4,6 +4,7 @@
   "site": {
     "name": "GreyLabel Technology",
     "shortName": "GreyLabel",
+    "themeName": "MT4 Gray Label",
     "slug": "greylabel-technology"
   },
   "framework": {
@@ -24,7 +25,7 @@
   },
   "wordpress": {
     "compatible": true,
-    "themeName": "GreyLabel Technology",
+    "themeName": "MT4 Gray Label",
     "themeSlug": "greylabel-technology",
     "textDomain": "greylabel-technology",
     "requiresWordPress": "6.5",
@@ -35,11 +36,11 @@
   "source": {
     "repository": "omarreact/mt4-grey-label-kickgent-next",
     "branch": "main",
-    "commit": "5e827860fdf0294e74a47bc535fe28ba4d89f9a4"
+    "commit": "local"
   },
   "build": {
-    "generatedAt": "2026-11-07T11:46:04.150Z",
-    "pageCount": 12,
+    "generatedAt": "2026-12-13T19:44:20.292Z",
+    "pageCount": 13,
     "htmlBasePath": "/mt4-grey-label-kickgent-next"
   },
   "capabilities": {
@@ -57,18 +58,18 @@
     "content": "greylabel-technology-content.json",
     "manager": "pintheme-manager-1.0.0.zip"
   },
-  "themeName": "GreyLabel Technology",
+  "themeName": "MT4 Gray Label",
   "themeSlug": "greylabel-technology",
   "themeVersion": "1.0.0",
   "wordpressCompatible": true,
   "htmlExport": true,
   "repository": "omarreact/mt4-grey-label-kickgent-next",
   "branch": "main",
-  "sourceCommit": "5e827860fdf0294e74a47bc535fe28ba4d89f9a4",
-  "generatedAt": "2026-11-07T11:46:04.150Z",
-  "pageCount": 12,
+  "sourceCommit": "local",
+  "generatedAt": "2026-12-13T19:44:20.293Z",
+  "pageCount": 13,
   "contentFeed": "wordpress/greylabel-technology/data/greylabel-technology-content.json",
-  "contentFeedSha256": "8335c5aba7ef71cc02d6fd5ec189c00638d618db00f8fc1ce012a38b3f8d8d23",
+  "contentFeedSha256": "64bdc4b44094b1cc2622c899b98857d08f0de04c82dd0ceaffe65060d5d94178",
   "releaseAssets": {
     "theme": "greylabel-technology-1.0.0.zip",
     "plugin": "pintheme-manager-1.0.0.zip",

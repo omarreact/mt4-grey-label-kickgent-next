@@ -24,6 +24,7 @@
         <?php if (!empty($pt['social_telegram'])): ?><a href="<?php echo esc_url($pt['social_telegram']); ?>" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m20 4-3 15-5-3.6-2.4 2.3.4-4.8L17 6.7 7.9 12.5 3 11Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></a><?php endif; ?>
       </div>
       <a href="<?php echo esc_url(home_url('/how-to-start-forex-brokerage/')); ?>"><?php esc_html_e('Brokerage launch guide', 'greylabel-technology'); ?></a>
+      <a href="<?php echo esc_url(home_url('/sitemap/')); ?>"><?php esc_html_e('Sitemap', 'greylabel-technology'); ?></a>
     </div>
   </div>
   <div class="pintheme-shell pintheme-footer-bottom"><?php echo esc_html($pt['footer_text']); ?></div>

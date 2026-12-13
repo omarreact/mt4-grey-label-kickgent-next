@@ -32,7 +32,8 @@ if (feed.pages.length !== config.routes.length || manifest.pageCount !== config.
 if (manifest.contentFeedSha256 !== checksum) throw new Error("PinTheme content checksum mismatch.");
 
 const style = readFileSync(resolve(theme, "style.css"), "utf8");
-if (!style.includes(`Theme Name: ${config.site.name}`) || !style.includes(`Text Domain: ${config.site.slug}`)) {
+const themeName = config.site.themeName || config.site.name;
+if (!style.includes(`Theme Name: ${themeName}`) || !style.includes(`Text Domain: ${config.site.slug}`)) {
   throw new Error("WordPress theme metadata does not match project identity.");
 }
 const functionsPhp = readFileSync(resolve(theme, "functions.php"), "utf8");

@@ -18,7 +18,7 @@ if (missing.length) throw new Error(`Missing PinTheme source files: ${missing.jo
 const content = readFileSync(resolve(root, "content/site.ts"), "utf8");
 for (const route of config.routes.filter((route) => route !== "/")) {
   const slug = route.slice(1);
-  if (!content.includes(`slug: "${slug}"`)) throw new Error(`Missing page definition: ${slug}`);
+  if (!content.includes(`slug: "${slug}"`) && !existsSync(resolve(root, "app", slug, "page.tsx"))) throw new Error(`Missing page definition: ${slug}`);
 }
 
 const nextConfig = readFileSync(resolve(root, "next.config.ts"), "utf8");

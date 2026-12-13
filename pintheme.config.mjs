@@ -63,5 +63,6 @@ export default {
     "/scale-forex-brokerage",
     "/about",
     "/contact",
+    "/sitemap",
   ],
 };

@@ -44,12 +44,31 @@ const exportedContentForRoute = (route) => {
   return cleanExportFragment(html.slice(start, end));
 };
 
+// Pages built only as Next.js app routes (such as /sitemap) have no entry in the canonical
+// page data, so their title and description come from the exported HTML instead.
+const exportedPageForRoute = (route, slug) => {
+  const file = resolve(root, config.outputs.htmlDirectory, slug, "index.html");
+  if (!existsSync(file)) {
+    // Before the first `next build` there is no export yet; keep a stub so the
+    // pipeline runs, and the real page is used once the export exists.
+    const title = slug.split("-").map((word) => word[0].toUpperCase() + word.slice(1)).join(" ");
+    console.warn(`PinTheme: no exported HTML for ${route} yet, using a placeholder until \`next build\` runs.`);
+    return { slug, title, description: "", markup: `<main><h1>${title}</h1></main>` };
+  }
+  const html = readFileSync(file, "utf8");
+  const decode = (value) => value.replace(/&amp;/g, "&").replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+  const title = html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1]?.replace(/<[^>]+>/g, "").trim();
+  const description = html.match(/<meta\b[^>]*\bname="description"[^>]*>/i)?.[0]?.match(/\bcontent="([^"]*)"/)?.[1];
+  if (!title) return null;
+  return { slug, title: decode(title), description: decode(description || ""), markup: "" };
+};
+
 const pages = config.routes.map((route) => {
   const slug = route === "/" ? "home" : route.replace(/^\/+|\/+$/g, "");
-  const page = source[slug];
+  const exported = exportedContentForRoute(route);
+  const page = source[slug] || exportedPageForRoute(route, slug);
   if (!page) throw new Error(`Missing canonical page data for route ${route}.`);
 
-  const exported = exportedContentForRoute(route);
   return {
     slug: page.slug,
     title: page.title,
