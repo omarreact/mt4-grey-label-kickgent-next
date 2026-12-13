@@ -36,10 +36,10 @@
   "source": {
     "repository": "omarreact/mt4-grey-label-kickgent-next",
     "branch": "main",
-    "commit": "local"
+    "commit": "ad0a53df76a80ad5dbc627cfec6b5ab2f7181424"
   },
   "build": {
-    "generatedAt": "2026-12-13T19:44:20.292Z",
+    "generatedAt": "2026-12-13T19:45:20.929Z",
     "pageCount": 13,
     "htmlBasePath": "/mt4-grey-label-kickgent-next"
   },
@@ -65,11 +65,11 @@
   "htmlExport": true,
   "repository": "omarreact/mt4-grey-label-kickgent-next",
   "branch": "main",
-  "sourceCommit": "local",
-  "generatedAt": "2026-12-13T19:44:20.293Z",
+  "sourceCommit": "ad0a53df76a80ad5dbc627cfec6b5ab2f7181424",
+  "generatedAt": "2026-12-13T19:45:20.929Z",
   "pageCount": 13,
   "contentFeed": "wordpress/greylabel-technology/data/greylabel-technology-content.json",
-  "contentFeedSha256": "64bdc4b44094b1cc2622c899b98857d08f0de04c82dd0ceaffe65060d5d94178",
+  "contentFeedSha256": "758a436e67533cbb5674df35220fec8580bf5bccd666d29b97cb1a14c9b0e11f",
   "releaseAssets": {
     "theme": "greylabel-technology-1.0.0.zip",
     "plugin": "pintheme-manager-1.0.0.zip",
