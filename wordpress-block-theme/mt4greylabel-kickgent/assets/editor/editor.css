@@ -1,0 +1,2 @@
+/* Block editor only (never loaded on the site): show what the site's scripts reveal, so it can be edited. */
+.editor-styles-wrapper [data-hero-copy], .editor-styles-wrapper [data-journey-panel] { visibility: visible !important; opacity: 1 !important; }
